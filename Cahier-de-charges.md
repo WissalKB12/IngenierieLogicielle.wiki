@@ -11,7 +11,7 @@ Cette page est hébergée sur le GitHub Wiki du dépôt :
 **Type** : Application Web Java Spring Boot
 
 **Objectif principal** :  
-Développer une application Web permettant aux utilisateurs de soumettre des tickets (problèmes/bugs/demandes), et aux administrateurs de les suivre, assigner, traiter et clôturer.
+Une application Web permettant aux utilisateurs de soumettre des tickets (problèmes/bugs/demandes), et aux administrateurs de les suivre, assigner, traiter et clôturer.
 
 **Fonctionnalités principales** :
 - Création de tickets avec pièces jointes  
@@ -69,4 +69,4 @@ Développer une application Web permettant aux utilisateurs de soumettre des tic
 **Plan de versionnement** :
 - Version initiale : `0.0.1-SNAPSHOT`  
 - Première version stable : `1.0.0`  
-- Suivi selon le schéma **SemVer (X.Y.Z)**
+
