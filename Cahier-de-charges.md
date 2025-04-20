@@ -1,9 +1,9 @@
 <html>
 <body>
 <!--StartFragment--><h2 data-start="263" data-end="313" class="">🧾 1er Rendu : Création d’un Cahier des Charges</h2>
-<h3 data-start="315" data-end="354" class="">🔗 Lien de la page Wiki (à créer)</h3>
+<h3 data-start="315" data-end="354" class="">🔗 Lien de la page Wiki</h3>
 <blockquote data-start="355" data-end="452">
-<p data-start="357" data-end="452" class="">Ex : <a data-start="362" data-end="452" rel="noopener" target="_new" class="" href="https://github.com/BhoirSujit/todo-app/wiki">https://github.com/BhoirSujit/todo-app/wiki</a></p>
+<p data-start="357" data-end="452" class=""> <a data-start="362" data-end="452" rel="noopener" target="_new" class="" href="https://github.com/BhoirSujit/todo-app/wiki">https://github.com/BhoirSujit/todo-app/wiki</a></p>
 </blockquote>
 <hr data-start="454" data-end="457" class="">
 <h3 data-start="459" data-end="521" class="">📝 <strong data-start="466" data-end="521">1. Description détaillée du projet et des objectifs</strong></h3>
