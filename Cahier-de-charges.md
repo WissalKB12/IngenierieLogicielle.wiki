@@ -9,7 +9,7 @@
 <h3 data-start="459" data-end="521" class="">📝 <strong data-start="466" data-end="521">1. Description détaillée du projet et des objectifs</strong></h3>
 <p data-start="523" data-end="586" class=""><strong data-start="523" data-end="540">Nom du projet</strong> : ToDo App – Application de gestion de tâches</p>
 <p data-start="588" data-end="926" class=""><strong data-start="588" data-end="610">Objectif principal</strong> :<br data-start="612" data-end="615">
-Développer une application web simple permettant à un utilisateur de créer, visualiser, modifier et supprimer des tâches. L’objectif est d’appliquer une architecture <strong data-start="781" data-end="795">Full Stack</strong> (Frontend + Backend + Base de données) et de mettre en œuvre les bonnes pratiques DevOps (versioning, intégration continue, etc.).</p>
+ Une application web simple permettant à un utilisateur de créer, visualiser, modifier et supprimer des tâches. L’objectif est d’appliquer une architecture <strong data-start="781" data-end="795">Full Stack</strong> (Frontend + Backend + Base de données) et de mettre en œuvre les bonnes pratiques DevOps (versioning, intégration continue, etc.).</p>
 <p data-start="928" data-end="961" class=""><strong data-start="928" data-end="961">Fonctionnalités principales :</strong></p>
 <ul data-start="962" data-end="1162">
 <li data-start="962" data-end="1015" class="">
