@@ -129,16 +129,10 @@ Scrum Master (si projet en équipe) | Supervise la planification et l’organisa
 <h4 data-start="3040" data-end="3067" class="">Stratégie de version :</h4>
 <ul data-start="3068" data-end="3272">
 <li data-start="3068" data-end="3272" class="">
-<p data-start="3070" data-end="3154" class="">Suivi des versions via <a data-start="3093" data-end="3130" rel="noopener" target="_new" class="">SemVer</a> : <strong data-start="3133" data-end="3154">MAJOR.MINOR.PATCH</strong></p>
-<ul data-start="3157" data-end="3272">
-<li data-start="3157" data-end="3192" class="">
-<p data-start="3159" data-end="3192" class="">MAJOR : changements incompatibles</p>
-</li>
-<li data-start="3195" data-end="3239" class="">
-<p data-start="3197" data-end="3239" class="">MINOR : ajout de nouvelles fonctionnalités</p>
-</li>
-<li data-start="3242" data-end="3272" class="">
-<p data-start="3244" data-end="3272" class="">PATCH : corrections mineures</p>
+Plan de versionnement :
+•	Version initiale : 0.0.1-SNAPSHOT
+•	Première version stable : 1.0.0
+
 </li>
 </ul>
 </li>
